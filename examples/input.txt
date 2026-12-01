@@ -1,0 +1,5 @@
+/// Add two amounts.
+pub fnc add(int x, int y): int {
+  return x + y;
+}
+fnc hidden(): void {}

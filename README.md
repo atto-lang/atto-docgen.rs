@@ -31,3 +31,9 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 This is a line-oriented outline generator for simple source. Multiline signatures, nested scope analysis and compiler-verified examples are future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
+
+Standalone block comments are skipped, including nested block comments.
